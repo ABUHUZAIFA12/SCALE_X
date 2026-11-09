@@ -67,19 +67,32 @@ header{
     justify-content:center;
     background-color: rgb(21, 22, 22);
     border-radius: 10px;
+
 }
 .gs button{
+    height: 100%;
+    width: 100%;
     font-size: large;
     background: none;
     border: none;
     color: white;
+    border-radius: 10px;
+
+}
+.gs :hover{
+    background-color: orangered;
+    transition: ease-in-out;
+    transition-duration: .5s;
+    border-radius: 10px;
+
 }
 .txt h1{
     font-size: 198px;
     font-weight:600;
 }
 .btns{
-    margin-top: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
     height: 50px;
     width: 100%;
     display: flex;
