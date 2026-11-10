@@ -105,13 +105,64 @@ header{
     border: none;
     color: white;
     height: 100%;
-    width: 10%;
+    width: 9%;
     font-size: 20px;
-    border-radius: 50px;
+    border-radius: 60px;
     background-color: rgb(21, 22, 22);
 }
 .btns :hover{
     background-color: orangered;
     transition: ease-in-out;
     transition-duration: .5s;
+}
+.lower{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.cards{
+    margin: 10px 10px;
+    height: 100%;
+    width: 35%;
+    background-color: rgb(21, 22, 22);
+    border-radius: 30px;
+     overflow: hidden;
+    background-size: cover;
+}
+.image{
+    height: 60%;
+    width: 100%;
+    border-radius: 30px;
+}
+.image img{
+    height: 100%;
+    width: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+.text{
+    padding: 20px 40px;
+    height: 50%;
+    width: 100%;
+}
+.text button{
+    border: none;
+    height: 40px;
+    width: 120px;
+    font-size: 20px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    color: orangered;
+    background-color: rgb(81, 31, 13);
+}
+.text h6{
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.text span{
+    opacity: .5;
 }
